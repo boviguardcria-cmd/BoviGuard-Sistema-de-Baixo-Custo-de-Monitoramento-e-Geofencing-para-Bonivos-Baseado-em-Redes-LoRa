@@ -1,7 +1,7 @@
 // =====================================================================
 // BOVIGUARD - Firmware da coleira (ESP32 + GPS + LoRa + Deep Sleep)
 // Revisao da celula de programacao: ver lista de alteracoes no final.
-// Por Lucas França; Lara e Danielly
+// Por Lucas França; Lara e Danielly.
 // Ciclo: acorda -> inicia LoRa -> busca GPS -> transmite -> dorme.
 // =====================================================================
 
