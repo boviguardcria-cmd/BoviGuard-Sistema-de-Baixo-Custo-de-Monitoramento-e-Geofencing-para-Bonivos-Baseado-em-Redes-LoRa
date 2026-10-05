@@ -377,8 +377,4 @@ O BoviGuard encontra-se em fase de desenvolvimento e validação do protótipo. 
 
 ---
 
-BoviGuard
-
-seu gado na palma da sua mão.
-
 ![Image Alt](https://github.com/boviguardcria-cmd/BoviGuard-Sistema-de-Baixo-Custo-de-Monitoramento-e-Geofencing-para-Bonivos-Baseado-em-Redes-LoRa/blob/main/WhatsApp%20Image%202026-09-05%20at%2009.13.04.jpeg?raw=true)
