@@ -234,20 +234,6 @@ Serão avaliados:
 
 ---
 
-📅 Cronograma
-
-O desenvolvimento está planejado para 6 meses:
-
-Mês| Etapa
-1| Planejamento, seleção e nivelamento
-2| Prototipagem das coleiras
-3| Gateway e infraestrutura de rede
-4| Dashboard e gabinetes físicos
-5| Testes de campo e validação
-6| Disseminação, relatórios e encerramento
-
----
-
 📁 Estrutura do repositório
 
 A estrutura sugerida para este repositório é:
@@ -364,6 +350,8 @@ Tema: Agronegócios
 Local: Bom Conselho — Pernambuco, Brasil
 
 Coordenação Geral: Prof. Kledson Dário Gomes Silva
+
+Auxiliar: Prof. Sam
 
 Desenvolvimento: Espaço CRIA — ETE Francisco de Matos Sobrinho
 
