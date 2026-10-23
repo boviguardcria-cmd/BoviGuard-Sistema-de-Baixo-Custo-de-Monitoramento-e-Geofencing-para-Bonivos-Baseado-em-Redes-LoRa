@@ -141,13 +141,21 @@ Para reduzir falsos alertas causados por oscilações do GPS, a proposta utiliza
 Coleira inteligente
 
 Componente| Especificação
+
 🧠 Microcontrolador| ESP32-WROOM-32D
+
 📍 GPS| NEO-M8N (u-blox)
+
 📡 LoRa| SX1276 (Semtech)
+
 🔋 Bateria| LiPo 3,7 V — 2000 mAh
+
 🖨️ Gabinete| PETG com impressão 3D
+
 💧 Proteção| IP65
+
 ⚡ Consumo médio estimado| ~5 mA
+
 🔋 Autonomia estimada| 15–20 dias
 
 As coleiras utilizam deep sleep no ESP32 para reduzir o consumo energético.
