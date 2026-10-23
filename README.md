@@ -201,21 +201,6 @@ A estimativa apresentada na proposta considera um consumo médio de aproximadame
 
 ---
 
-📊 Indicadores de sucesso
-
-O projeto estabelece as seguintes metas:
-
-Indicador| Meta
-🔋 Autonomia da bateria| ≥ 15 dias
-📍 Precisão do GPS| ± 2,5 m
-📡 Alcance LoRa| ≥ 5 km
-🚨 Acurácia do geofencing| > 95%
-🖥️ Uptime do sistema| ≥ 99%
-👨‍🌾 Satisfação do produtor| ≥ 4/5
-✅ Conclusão do projeto| 100%
-
----
-
 🧪 Testes de campo
 
 A validação será realizada em uma propriedade rural parceira no entorno de Bom Conselho — PE.
