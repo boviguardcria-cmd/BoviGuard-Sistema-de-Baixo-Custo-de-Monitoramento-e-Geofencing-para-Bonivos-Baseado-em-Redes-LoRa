@@ -179,16 +179,22 @@ O Gateway proposto utiliza:
 O ecossistema de software previsto inclui:
 
 Tecnologia| Função
+
 Arduino IDE| Desenvolvimento do firmware
+
 ESP32| Controle da coleira
+
 MQTT| Comunicação dos dados
+
 HiveMQ Cloud| Broker MQTT
+
 Mosquitto| Alternativa de broker MQTT
+
 ThingsBoard| Dashboard IoT
+
 Node-RED| Alternativa para desenvolvimento da interface
-Wokwi / Tinkercad| Simulação e prototipagem inicial
-CAD| Modelagem dos gabinetes
-KiCad| Esquemáticos dos circuitos
+
+Blender / Cura| Modelagem dos esquemáticos e circuitos
 
 O projeto prioriza ferramentas de código aberto e serviços com camadas gratuitas para reduzir os custos de implementação.
 
