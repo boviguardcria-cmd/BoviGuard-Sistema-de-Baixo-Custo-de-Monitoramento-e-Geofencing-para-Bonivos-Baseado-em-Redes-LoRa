@@ -1,0 +1,14 @@
+[Unit]
+Description=BoviGuard - ponte ESP32 (LoRa) -> broker MQTT
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/boviguard/ponte_lora_mqtt.py /etc/boviguard/ponte.conf
+Restart=always
+RestartSec=5
+User=boviguard
+Group=dialout
+
+[Install]
+WantedBy=multi-user.target
