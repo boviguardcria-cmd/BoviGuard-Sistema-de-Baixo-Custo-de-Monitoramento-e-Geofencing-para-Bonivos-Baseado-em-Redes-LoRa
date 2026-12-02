@@ -67,3 +67,8 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Senhas: nunca enviar ao GitHub
+segredos.h
+ponte.conf
+_pycache_/
