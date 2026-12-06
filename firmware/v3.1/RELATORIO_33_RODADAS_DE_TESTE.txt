@@ -1,0 +1,495 @@
+== Rodada 1 (paho-mqtt 1.6.1; coleira numero 62; TDMA com 2 coleiras, relogio +-0.019, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 62 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (5 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (2 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 1: 12 de 12 passos OK ==
+RESULTADO 1 0
+== Rodada 2 (paho-mqtt 2.1.0; coleira numero 47; TDMA com 2 coleiras, relogio +-0.077, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 47 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (5 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (2 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (22 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 2: 12 de 12 passos OK ==
+RESULTADO 2 0
+== Rodada 3 (paho-mqtt 1.6.1; coleira numero 18; TDMA com 10 coleiras, relogio +-0.027, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 18 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (22 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 3: 12 de 12 passos OK ==
+RESULTADO 3 0
+== Rodada 4 (paho-mqtt 2.1.0; coleira numero 3; TDMA com 10 coleiras, relogio +-0.027, GPS falha 0.2) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 3 (ESP32, nucleo 3.3.13) (6 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (22 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 4: 12 de 12 passos OK ==
+RESULTADO 4 0
+== Rodada 5 (paho-mqtt 1.6.1; coleira numero 78; TDMA com 10 coleiras, relogio +-0.054, GPS falha 0.2) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 78 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 5: 12 de 12 passos OK ==
+RESULTADO 5 0
+== Rodada 6 (paho-mqtt 2.1.0; coleira numero 49; TDMA com 45 coleiras, relogio +-0.066, GPS falha 0.05) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 49 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (45 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (22 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 6: 12 de 12 passos OK ==
+RESULTADO 6 0
+== Rodada 7 (paho-mqtt 1.6.1; coleira numero 34; TDMA com 45 coleiras, relogio +-0.033, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 34 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (45 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 7: 12 de 12 passos OK ==
+RESULTADO 7 0
+== Rodada 8 (paho-mqtt 2.1.0; coleira numero 5; TDMA com 90 coleiras, relogio +-0.026, GPS falha 0.1) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 5 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (90 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (8 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 8: 12 de 12 passos OK ==
+RESULTADO 8 0
+== Rodada 9 (paho-mqtt 1.6.1; coleira numero 80; TDMA com 90 coleiras, relogio +-0.042, GPS falha 0.2) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 80 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (8 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (90 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (22 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 9: 12 de 12 passos OK ==
+RESULTADO 9 0
+== Rodada 10 (paho-mqtt 2.1.0; coleira numero 65; TDMA com 90 coleiras, relogio +-0.05, GPS falha 0.1) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 65 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (90 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 10: 12 de 12 passos OK ==
+RESULTADO 10 0
+== Rodada 11 (paho-mqtt 1.6.1; coleira numero 36; TDMA com 1 coleiras, relogio +-0.042, GPS falha 0.1) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 36 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (1 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (1 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 11: 12 de 12 passos OK ==
+RESULTADO 11 0
+== Rodada 12 (paho-mqtt 2.1.0; coleira numero 21; TDMA com 1 coleiras, relogio +-0.043, GPS falha 0.05) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (1 s)
+  [ok]    compila coleira numero 21 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (5 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (1 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 12: 12 de 12 passos OK ==
+RESULTADO 12 0
+== Rodada 13 (paho-mqtt 1.6.1; coleira numero 6; TDMA com 1 coleiras, relogio +-0.028, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (1 s)
+  [ok]    compila coleira numero 6 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (1 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (8 s)
+== Rodada 13: 12 de 12 passos OK ==
+RESULTADO 13 0
+== Rodada 14 (paho-mqtt 2.1.0; coleira numero 67; TDMA com 2 coleiras, relogio +-0.017, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 67 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (5 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (2 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 14: 12 de 12 passos OK ==
+RESULTADO 14 0
+== Rodada 15 (paho-mqtt 1.6.1; coleira numero 52; TDMA com 2 coleiras, relogio +-0.078, GPS falha 0.05) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 52 (ESP32, nucleo 3.3.13) (9 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (2 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 15: 12 de 12 passos OK ==
+RESULTADO 15 0
+== Rodada 16 (paho-mqtt 2.1.0; coleira numero 23; TDMA com 10 coleiras, relogio +-0.035, GPS falha 0.2) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (1 s)
+  [ok]    compila coleira numero 23 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 16: 12 de 12 passos OK ==
+RESULTADO 16 0
+== Rodada 17 (paho-mqtt 1.6.1; coleira numero 8; TDMA com 10 coleiras, relogio +-0.047, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 8 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 17: 12 de 12 passos OK ==
+RESULTADO 17 0
+== Rodada 18 (paho-mqtt 2.1.0; coleira numero 83; TDMA com 10 coleiras, relogio +-0.023, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 83 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 18: 12 de 12 passos OK ==
+RESULTADO 18 0
+== Rodada 19 (paho-mqtt 1.6.1; coleira numero 54; TDMA com 45 coleiras, relogio +-0.057, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (1 s)
+  [ok]    compila coleira numero 54 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (45 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 19: 12 de 12 passos OK ==
+RESULTADO 19 0
+== Rodada 20 (paho-mqtt 2.1.0; coleira numero 39; TDMA com 45 coleiras, relogio +-0.073, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 39 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (5 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (45 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 20: 12 de 12 passos OK ==
+RESULTADO 20 0
+== Rodada 21 (paho-mqtt 1.6.1; coleira numero 10; TDMA com 90 coleiras, relogio +-0.022, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 10 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (90 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 21: 12 de 12 passos OK ==
+RESULTADO 21 0
+== Rodada 22 (paho-mqtt 2.1.0; coleira numero 85; TDMA com 90 coleiras, relogio +-0.077, GPS falha 0.05) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 85 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (90 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 22: 12 de 12 passos OK ==
+RESULTADO 22 0
+== Rodada 23 (paho-mqtt 1.6.1; coleira numero 70; TDMA com 90 coleiras, relogio +-0.075, GPS falha 0.1) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 70 (ESP32, nucleo 3.3.13) (9 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (90 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (1 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 23: 12 de 12 passos OK ==
+RESULTADO 23 0
+== Rodada 24 (paho-mqtt 2.1.0; coleira numero 41; TDMA com 1 coleiras, relogio +-0.06, GPS falha 0.1) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 41 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (1 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 24: 12 de 12 passos OK ==
+RESULTADO 24 0
+== Rodada 25 (paho-mqtt 1.6.1; coleira numero 26; TDMA com 1 coleiras, relogio +-0.036, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 26 (ESP32, nucleo 3.3.13) (9 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (1 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (1 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 25: 12 de 12 passos OK ==
+RESULTADO 25 0
+== Rodada 26 (paho-mqtt 2.1.0; coleira numero 11; TDMA com 1 coleiras, relogio +-0.062, GPS falha 0.1) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 11 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (1 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (22 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 26: 12 de 12 passos OK ==
+RESULTADO 26 0
+== Rodada 27 (paho-mqtt 1.6.1; coleira numero 72; TDMA com 2 coleiras, relogio +-0.055, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 72 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (2 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (8 s)
+== Rodada 27: 12 de 12 passos OK ==
+RESULTADO 27 0
+== Rodada 28 (paho-mqtt 2.1.0; coleira numero 57; TDMA com 2 coleiras, relogio +-0.018, GPS falha 0.2) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 57 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (2 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 28: 12 de 12 passos OK ==
+RESULTADO 28 0
+== Rodada 29 (paho-mqtt 1.6.1; coleira numero 28; TDMA com 10 coleiras, relogio +-0.048, GPS falha 0.2) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 28 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (22 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 29: 12 de 12 passos OK ==
+RESULTADO 29 0
+== Rodada 30 (paho-mqtt 2.1.0; coleira numero 13; TDMA com 10 coleiras, relogio +-0.048, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 13 (ESP32, nucleo 3.3.13) (8 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (6 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (22 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 30: 12 de 12 passos OK ==
+RESULTADO 30 0
+== Rodada 31 (paho-mqtt 1.6.1; coleira numero 88; TDMA com 10 coleiras, relogio +-0.011, GPS falha 0) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 88 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (7 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (10 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (1 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 31: 12 de 12 passos OK ==
+RESULTADO 31 0
+== Rodada 32 (paho-mqtt 2.1.0; coleira numero 59; TDMA com 45 coleiras, relogio +-0.015, GPS falha 0.2) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 59 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (45 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (0 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 32: 12 de 12 passos OK ==
+RESULTADO 32 0
+== Rodada 33 (paho-mqtt 1.6.1; coleira numero 44; TDMA com 45 coleiras, relogio +-0.05, GPS falha 0.2) ==
+  [ok]    estatico (sintaxe, pyflakes, shellcheck, conf exemplo) (0 s)
+  [ok]    compila coleira numero 44 (ESP32, nucleo 3.3.13) (7 s)
+  [ok]    numero de coleira invalido e recusado (6 s)
+  [ok]    tdma_unit (contas do TDMA) (0 s)
+  [ok]    tdma_sim (45 coleiras, 24 h) (0 s)
+  [ok]    tdma_sim (90 coleiras, GPS perfeito) (0 s)
+  [ok]    leitura da mensagem: C x Python (1 s)
+  [ok]    geometria da cerca x Shapely (0 s)
+  [ok]    logica dos alertas (0 s)
+  [ok]    fila do Telegram (7 s)
+  [ok]    ponta a ponta (radio->MQTT->cerca->nuvem+Telegram) (21 s)
+  [ok]    instalador (2 vezes) (7 s)
+== Rodada 33: 12 de 12 passos OK ==
+RESULTADO 33 0

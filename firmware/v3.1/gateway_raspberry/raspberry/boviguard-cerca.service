@@ -1,0 +1,15 @@
+[Unit]
+Description=BoviGuard V3.1 - cerca virtual (geofencing) e avisos
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/boviguard/cerca_virtual.py /etc/boviguard/cerca.conf
+Restart=always
+RestartSec=10
+User=boviguard
+# Grupo boviguard: le o /etc/boviguard/cerca.conf (root:boviguard, 640)
+Group=boviguard
+
+[Install]
+WantedBy=multi-user.target

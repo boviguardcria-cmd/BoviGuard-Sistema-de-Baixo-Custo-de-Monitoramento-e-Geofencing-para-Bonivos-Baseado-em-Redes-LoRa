@@ -1,0 +1,17 @@
+[Unit]
+Description=BoviGuard V3.0 - receptor LoRa (SX1276 no SPI) -> broker MQTT
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/boviguard/receptor_lora_mqtt.py /etc/boviguard/receptor.conf
+Restart=always
+RestartSec=5
+User=boviguard
+# Grupo boviguard: le o /etc/boviguard/receptor.conf (root:boviguard, 640)
+Group=boviguard
+# spi: acesso ao radio (/dev/spidev0.0) | gpio: pino de reset (GPIO25)
+SupplementaryGroups=spi gpio
+
+[Install]
+WantedBy=multi-user.target
